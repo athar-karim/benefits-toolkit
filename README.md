@@ -35,7 +35,7 @@ Benefit proposals tend to arrive as a headline perk and a rough annual cost. Wha
 | **Total Rewards Model** | Pay stacked through the tax brackets and the net uplift across pay levels. |
 | **Checks and Definitions** | Self-checks on the ledger and a definitions and method page that states every assumption. |
 
-**Screens in the demo:** Overview · Plans · Plan View · Employees · Employee View · By Grade · Month in Review · Weekly Review · Design Models · Checks · Definitions and Method
+**Screens in the Demo:** Overview · Plans · Plan View · Employees · Employee View · By Grade · Month in Review · Weekly Review · Design Models · Checks · Definitions and Method
 
 ## How It Works
 
@@ -96,4 +96,4 @@ There is no install or build step. All data is embedded in `index.html`, so open
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
