@@ -37,6 +37,16 @@ Benefit proposals tend to arrive as a headline perk and a rough annual cost. Wha
 
 **Screens in the Demo:** Overview · Plans · Plan View · Employees · Employee View · By Grade · Month in Review · Weekly Review · Design Models · Checks · Definitions and Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Plan-Level Benefit Cost** | Cost of each benefit plan in the benefit register. |
+| **Benefit Cost by Grade** | Total benefit cost grouped by employee grade. |
+| **Home Loan Payback and Outstanding Balance** | Payback over the loan tenure and the outstanding balance, with an alternative clawback schedule and the taxable benefit under buy-and-lend. |
+| **Car Programme Cost** | Programme cost by grade tier and division, with the payslip before and after tax and early-exit treatment. |
+| **Net Pay Uplift** | In the Total Rewards Model, pay stacked through the tax brackets and the net uplift across pay levels. |
+
 ## How It Works
 
 ```text
